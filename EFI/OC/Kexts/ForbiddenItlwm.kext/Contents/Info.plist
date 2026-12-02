@@ -2,50 +2,28 @@
 <!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
 <plist version="1.0">
 <dict>
-	<key>BuildMachineOSBuild</key>
-	<string>24G830</string>
 	<key>CFBundleDevelopmentRegion</key>
 	<string>en</string>
 	<key>CFBundleExecutable</key>
-	<string>AirportItlwm</string>
+	<string>ForbiddenItlwm</string>
 	<key>CFBundleIdentifier</key>
-	<string>com.zxystd.AirportItlwm</string>
+	<string>org.forbiddenitlwm.ForbiddenItlwm</string>
 	<key>CFBundleInfoDictionaryVersion</key>
 	<string>6.0</string>
 	<key>CFBundleName</key>
-	<string>AirportItlwm</string>
+	<string>ForbiddenItlwm</string>
 	<key>CFBundlePackageType</key>
 	<string>KEXT</string>
 	<key>CFBundleShortVersionString</key>
-	<string>2.4.0</string>
-	<key>CFBundleSupportedPlatforms</key>
-	<array>
-		<string>MacOSX</string>
-	</array>
+	<string>0.7.0</string>
 	<key>CFBundleVersion</key>
-	<string>2.4.0</string>
-	<key>DTCompiler</key>
-	<string>com.apple.compilers.llvm.clang.1_0</string>
-	<key>DTPlatformBuild</key>
-	<string>24F74</string>
-	<key>DTPlatformName</key>
-	<string>macosx</string>
-	<key>DTPlatformVersion</key>
-	<string>15.5</string>
-	<key>DTSDKBuild</key>
-	<string>24F74</string>
-	<key>DTSDKName</key>
-	<string>macosx15.5</string>
-	<key>DTXcode</key>
-	<string>1640</string>
-	<key>DTXcodeBuild</key>
-	<string>16F6</string>
+	<string>0.7.0</string>
 	<key>IOKitPersonalities</key>
 	<dict>
 		<key>NetworkController</key>
 		<dict>
 			<key>CFBundleIdentifier</key>
-			<string>com.zxystd.AirportItlwm</string>
+			<string>org.forbiddenitlwm.ForbiddenItlwm</string>
 			<key>IOClass</key>
 			<string>AirportItlwm</string>
 			<key>IOMatchCategory</key>
@@ -62,7 +40,7 @@
 		<key>itlwm</key>
 		<dict>
 			<key>CFBundleIdentifier</key>
-			<string>com.zxystd.AirportItlwm</string>
+			<string>org.forbiddenitlwm.ForbiddenItlwm</string>
 			<key>IOClass</key>
 			<string>IOPCIEDeviceWrapper</string>
 			<key>IOPCIMatch</key>
@@ -73,16 +51,16 @@
 			<string>IOPCIDevice</string>
 		</dict>
 	</dict>
-	<key>LSMinimumSystemVersion</key>
-	<string>10.15</string>
 	<key>NSHumanReadableCopyright</key>
-	<string>Copyright © 2026 laobamac. Based on AirportItlwm by OpenIntelWireless.</string>
+	<string>ForbiddenItlwm: AirDrop (AWDL) for Intel Wi-Fi. Based on AirportItlwm for macOS Tahoe by laobamac and on itlwm by OpenIntelWireless. GPL-2.0.</string>
 	<key>OSBundleLibraries</key>
 	<dict>
 		<key>com.apple.driver.corecapture</key>
 		<string>1.0.0</string>
 		<key>com.apple.iokit.IO80211Family</key>
 		<string>1.5.0</string>
+		<key>com.apple.iokit.IOACPIFamily</key>
+		<string>1.0.0d1</string>
 		<key>com.apple.iokit.IONetworkingFamily</key>
 		<string>3.2</string>
 		<key>com.apple.iokit.IOPCIFamily</key>
