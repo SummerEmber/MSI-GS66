@@ -13,6 +13,9 @@ BIOS Verison       E16V1IMS.112
 macOS Version      Tahoe 26.7.3
 OpenCore Version   1.0.8
 ```
+## Important Settings for config.plist
+1. New `PlatformInfo` needs to be regenerated.
+
 ## BIOS Settings
 Enter Advanced BIOS Mode: Right Ctrl + Right Shift + Left Alt + F2
 ### Advanced
